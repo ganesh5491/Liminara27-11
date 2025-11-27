@@ -1,0 +1,42 @@
+[
+  {
+    "id": "65615702-b8e8-45f1-8a8e-a87b7bf31ed9",
+    "userId": "e65dbcbe-945c-4f54-8985-00b240fb4f88",
+    "total": "100",
+    "paymentMethod": "cod",
+    "customerName": "Ganesh Kale",
+    "customerPhone": "9028441589",
+    "customerEmail": "ganeshkale030303@gmail.com",
+    "shippingAddress": "bhumkar chowk, pune, Pune, Pune, Maharashtra",
+    "pincode": "411057",
+    "status": "pending",
+    "paymentId": null,
+    "paymentStatus": "pending",
+    "razorpayOrderId": null,
+    "razorpayPaymentId": null,
+    "razorpaySignature": null,
+    "trackingId": null,
+    "createdAt": "2025-11-27T15:11:28.607Z",
+    "updatedAt": "2025-11-27T15:11:28.607Z"
+  },
+  {
+    "id": "763ea665-47a6-43e9-9ec2-9e3ca295fdeb",
+    "userId": "c08d2771-edb8-4f88-9ae4-638df8fec9d3",
+    "total": "100",
+    "paymentMethod": "cod",
+    "customerName": "soham kale",
+    "customerPhone": "8459271486",
+    "customerEmail": "ganeshkale5491@gmail.com",
+    "shippingAddress": "Guruji chowk nanded, nanded, nanded, Maharashtra",
+    "pincode": "431605",
+    "status": "pending",
+    "paymentId": null,
+    "paymentStatus": "pending",
+    "razorpayOrderId": null,
+    "razorpayPaymentId": null,
+    "razorpaySignature": null,
+    "trackingId": null,
+    "createdAt": "2025-11-27T15:36:32.115Z",
+    "updatedAt": "2025-11-27T15:36:32.115Z"
+  }
+]

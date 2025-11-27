@@ -1,0 +1,30 @@
+[
+  {
+    "id": "e65dbcbe-945c-4f54-8985-00b240fb4f88",
+    "email": "ganeshkale030303@gmail.com",
+    "name": "ganeshkale030303",
+    "phone": null,
+    "provider": "otp",
+    "firstName": null,
+    "lastName": null,
+    "address": null,
+    "profileImageUrl": null,
+    "passwordHash": null,
+    "createdAt": "2025-11-27T15:10:35.490Z",
+    "updatedAt": "2025-11-27T15:10:35.490Z"
+  },
+  {
+    "id": "c08d2771-edb8-4f88-9ae4-638df8fec9d3",
+    "email": "ganeshkale5491@gmail.com",
+    "name": "ganeshkale5491",
+    "phone": null,
+    "provider": "otp",
+    "firstName": null,
+    "lastName": null,
+    "address": null,
+    "profileImageUrl": null,
+    "passwordHash": null,
+    "createdAt": "2025-11-27T15:35:06.028Z",
+    "updatedAt": "2025-11-27T15:35:06.028Z"
+  }
+]

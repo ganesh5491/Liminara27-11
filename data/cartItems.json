@@ -1,0 +1,51 @@
+[
+  {
+    "id": "6ae337e2-0459-47ce-860c-63d43b12731a",
+    "userId": "e65dbcbe-945c-4f54-8985-00b240fb4f88",
+    "productId": "101",
+    "quantity": 2,
+    "createdAt": "2025-11-27T15:13:12.025Z"
+  },
+  {
+    "id": "d2d61fae-5bf3-4c95-b9b3-e83c91689b6a",
+    "userId": "e65dbcbe-945c-4f54-8985-00b240fb4f88",
+    "productId": "cos-006",
+    "quantity": 1,
+    "createdAt": "2025-11-27T15:13:34.029Z"
+  },
+  {
+    "id": "ed076646-7f98-4994-a66c-01dcbfec6224",
+    "userId": "e65dbcbe-945c-4f54-8985-00b240fb4f88",
+    "productId": "cos-002",
+    "quantity": 1,
+    "createdAt": "2025-11-27T15:33:34.005Z"
+  },
+  {
+    "id": "0bc3cee7-18f7-4fa4-8d0a-62d63823de33",
+    "userId": "c08d2771-edb8-4f88-9ae4-638df8fec9d3",
+    "productId": "102",
+    "quantity": 2,
+    "createdAt": "2025-11-27T15:37:16.724Z"
+  },
+  {
+    "id": "5c0b4ea2-b909-499d-b35c-189c858b34c8",
+    "userId": "c08d2771-edb8-4f88-9ae4-638df8fec9d3",
+    "productId": "cos-001",
+    "quantity": 2,
+    "createdAt": "2025-11-27T15:37:32.203Z"
+  },
+  {
+    "id": "22d83f64-314d-4c5d-b7f5-296c212cafc8",
+    "userId": "c08d2771-edb8-4f88-9ae4-638df8fec9d3",
+    "productId": "cos-004",
+    "quantity": 1,
+    "createdAt": "2025-11-27T15:37:53.672Z"
+  },
+  {
+    "id": "4e3c2b1b-15a2-42f7-bb37-34b190b1475e",
+    "userId": "c08d2771-edb8-4f88-9ae4-638df8fec9d3",
+    "productId": "cos-002",
+    "quantity": 2,
+    "createdAt": "2025-11-27T15:42:22.492Z"
+  }
+]
